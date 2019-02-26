@@ -1,0 +1,1 @@
+[sample data avro csv parquet json orc](https://github.com/Teradata/kylo/tree/master/samples/sample-data)
